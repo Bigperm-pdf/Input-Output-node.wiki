@@ -1,0 +1,1 @@
+Main network that mined deposit address on Input/Output Node.
