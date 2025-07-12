@@ -1,8 +1,7 @@
 Entire Node ID from Pittsburgh Digital Firm LLC for DATA
 INPUT/OUTPUT NODE @ 200 MAX SUPPLY
 
-Input/Output Node
-Mintme Blockchain : Mainframe
+Input/Output Node 1; Mainframe
 0x54D7c78CF0159448Dfb6b3Db14BD3564eEcDfcB9
 0xe76DDc29E33C7737F013ee29c7D1f870f6816b6A
 0x01Bf3833507FF4877CADed54B2C3402f6F2A735c
